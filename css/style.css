@@ -1,0 +1,31 @@
+:root{
+    --cor1: #292828;
+    --cor2: #A4907C;
+    --cor3: #C8B6A6;
+    --cor4: #eee9e2fe;
+    --cor5: #f7f4f4;
+    --cor6: #070707;
+    --cor7: #346902;
+
+}
+
+.nav_color{
+
+background-color: var(--cor1);
+}
+
+.header{
+
+    /* border: 1px solid red; */
+    height: 60svh;
+    background-image: url(https://picsum.photos/1400/450);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: var(--cor1);
+
+}
+.texto{
+    text-align: justify;
+}
+
